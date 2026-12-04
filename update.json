@@ -1,4 +1,8 @@
 {
+  "maintenance": false,
+  "maintenanceTitle": "Scheduled Maintenance",
+  "maintenanceMessage": "This app is under maintenance, please try again after a little bit.",
+  "maintenanceEta": "~15 mins",
   "versionCode": 2,
   "versionName": "1.1",
   "minSupportedVersionCode": 1,
