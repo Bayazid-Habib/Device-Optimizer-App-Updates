@@ -1,1 +1,36 @@
+Device Optimizer — Smart System Control, Privacy Auditing & Storage Insights
 
+Device Optimizer is an all-in-one Android utility engineered to give you deep visibility and hands-free control over background apps, app cache, device storage, and app permission activity—without bloat, ads, or unnecessary background drain.
+
+CORE UTILITIES
+
+1. App Process Terminator
+• Detects recently active background apps, user apps, and system apps alongside real-time RAM usage.
+• Protect essential apps (e.g., messaging, music, alarms) with a dedicated Terminator Whitelist.
+• Supports single-app inspection as well as Automated Deep Force-Stop queues via Android Accessibility, strictly keeping user data intact.
+
+2. Cache Clean
+• Measures per-app detectable cache via Android StorageStats and lets you filter out tiny caches using a custom "Ignore Cache size" threshold.
+• Maintains an independent Cache Protected Whitelist so chosen apps never lose their cached data.
+• Automates "Clear cache" taps safely through Deep Clean Automation while strictly blocking "Clear data / Clear storage".
+
+3. Auto AppLock Detection & Clean History
+• Automatically detects fingerprint, PIN, or pattern AppLock overlays during Settings automation, pauses cleanly until you unlock, and resumes right where it left off without skipping apps.
+• Keeps separate Process Terminator and Cache Clean logs in History for clear tracking.
+
+4. Permission Inspector & Access Log (Privacy CID)
+• Permissions & App Insights: Breaks down sensitive permissions (Camera, Microphone, Location, Contacts, Phone, Call Logs, SMS, Storage, Notifications, Overlay, Accessibility, Bluetooth, Body Sensors) by category and per app.
+• Real-Time Active Monitor: Alerts immediately when apps hold active camera, mic, foreground location, or call indicator sessions.
+• Access Log & Timeline: Shows Latest App Access (duration, start/end timestamps) and a chronological Access History across 24h / 7-day windows.
+• Optional Built-in Deep OS AppOps Audit: On Android 11+, users can unlock deeper OS-level AppOps auditing directly inside the app via built-in Wireless Debugging Pairing (no PC or extra app needed) to catch even non-Green-Dot accesses like Contacts, SMS, Call Logs, and Clipboard, with guided steps and anti-disconnect tips.
+
+5. Storage Analyzer
+• Inspects Internal Phone Storage, SD Cards, and connected USB OTG drives with a category breakdown (Videos, Images, Audio, Documents, APKs, Archives, Apps & System) and largest-file view.
+
+6. Live Status Monitor, Limit Alerts & Automation Scheduler
+• Optional screen-ON-only Live Status Notification (zero wake-ups when screen is off) plus independent floating/banner Limit Alerts when Active Apps or Total Cache crosses your threshold.
+• Built-in Automation Scheduler to set Daily, Weekly, or Custom-date alarm reminders for utility tasks with Notification, Sound, and Vibration controls.
+
+7. Built-in Setup Guide & In-App Updates
+• Brand-aware Help section for configuring privileges across Stock Android, Xiaomi/MIUI/HyperOS, Samsung, OnePlus, Oppo, Vivo, and Realme.
+• Direct in-app update checker, live Developer's Message feed, and version changelog synced remotely.
