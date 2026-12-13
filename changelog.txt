@@ -1,3 +1,2 @@
-What's New in v1.1:
 • App published in Github Release 
  [00.12.2026]
