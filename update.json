@@ -9,6 +9,5 @@
   "forceUpdate": false,
   "title": "New Update Available",
   "changelog": "• Initial remote update setup",
-  "apkUrl": "https://github.com/Bayazid-Habib/Device-Optimizer-App-Updates/releases/download/v1.1/app-debug.apk",
-  "publishedAt": "2026-11-28"
+  "apkUrl": "https://github.com/Bayazid-Habib/DeviceKit-Automation/releases/download/v1.1-Beta/DeviceKit-Automation-v1.1-Beta.apk"  "publishedAt": "2026-11-28"
 }
