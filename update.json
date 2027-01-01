@@ -9,6 +9,6 @@
   "forceUpdate": false,
   "title": "New Update Available",
   "changelog": "• Fixed slow Force Stop & stuck returning message on Android 11\n• Improved Cache Cleaning speed and accuracy on large-cache apps\n• Fixed Wireless ADB pairing on Android 11 devices\n• Improved remote update check reliability",
-  "apkUrl": "https://github.com/Bayazid-Habib/DeviceKit-Automation/releases/download/v1.1-Beta/DeviceKit-Automation-v1.1-Beta.apk",  
+  "apkUrl": "https://github.com/Bayazid-Habib/DeviceKit-Automation/releases/download/v1.2-Beta/DeviceKit-Automation-v1.2-latest.apk",  
   "publishedAt": "2027-01-01"
 }
