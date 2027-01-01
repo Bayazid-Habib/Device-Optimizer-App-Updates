@@ -4,11 +4,11 @@
   "maintenanceMessage": "This app is under maintenance, please try again after a little bit.",
   "maintenanceEta": "~2 mins",
   "versionCode": 2,
-  "versionName": "1.1",
+  "versionName": "1.2 Beta",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "title": "New Update Available",
-  "changelog": "• Initial remote update setup",
+  "changelog": "• Fixed slow Force Stop & stuck returning message on Android 11\n• Improved Cache Cleaning speed and accuracy on large-cache apps\n• Fixed Wireless ADB pairing on Android 11 devices\n• Improved remote update check reliability",
   "apkUrl": "https://github.com/Bayazid-Habib/DeviceKit-Automation/releases/download/v1.1-Beta/DeviceKit-Automation-v1.1-Beta.apk",  
   "publishedAt": "2027-01-01"
 }
